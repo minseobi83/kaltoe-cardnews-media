@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-12-21T00:41:07.655Z",
+  "fallback": {
+    "name": "칼퇴AI 스킬 모음",
+    "url": "https://kaltoe-ai.notion.site"
+  },
+  "by_date": {
+    "2026-12-21": {
+      "name": "공손한 문의 메일 스킬",
+      "url": "https://kaltoe-ai.notion.site/43ce3a7349b481f4aee7deb16fb1f0be"
+    },
+    "2026-12-23": {
+      "name": "회의 메일 요약 스킬",
+      "url": "https://kaltoe-ai.notion.site/43ce3a7349b481de92f2dbbe0f723530"
+    }
+  }
+}
