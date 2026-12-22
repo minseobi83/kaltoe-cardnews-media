@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:06:45.219Z",
+  "updated_at": "2026-12-22T15:58:28.652Z",
   "fallback": {
     "name": "칼퇴AI 스킬 모음",
     "url": "https://kaltoe-ai.notion.site"
@@ -12,6 +12,10 @@
     "2026-12-23": {
       "name": "회의 메일 요약 스킬",
       "url": "https://kaltoe-ai.notion.site/43ce3a7349b481de92f2dbbe0f723530"
+    },
+    "2026-12-25": {
+      "name": "보내기 전 메일 점검 스킬",
+      "url": "https://kaltoe-ai.notion.site/43ee3a7349b481b889e9dfd6d029dcb8"
     }
   }
 }
